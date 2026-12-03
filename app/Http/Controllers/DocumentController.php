@@ -26,6 +26,7 @@ class DocumentController extends Controller
 
         return view('documents.index', [
             'documents' => $documents,
+            'totalDocuments' => Document::count(),
             'categories' => Category::orderBy('id')->get(),
             'studyPrograms' => StudyProgram::orderBy('name_id')->get(),
             'filters' => $request->only(['q', 'category', 'study_program', 'year', 'sort']),
