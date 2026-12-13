@@ -59,7 +59,7 @@
             <p class="stat-label">{{ __('app.document.program') }}</p>
         </article>
 
-        <article class="bento-card bento-wide bento-dark">
+        <article class="bento-card bento-wide bento-accent">
             <h2>{{ __('app.home.upload_prompt') }}</h2>
             <p>{{ __('app.home.upload_desc') }}</p>
             <div>
